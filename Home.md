@@ -2,7 +2,7 @@ Welcome to the sysbus wiki!
 
 ###Konami Code
 
-Il y a une trace du [Konami Code](https://en.wikipedia.org/wiki/Konami_Code) Konami Code] dans la Livebox 4 !
+Il y a une trace du [Konami Code](https://en.wikipedia.org/wiki/Konami_Code) dans la Livebox 4 !
 
 Dans le JavaScript chapeau [http://livebox.home/mhsLoader-built.js](http://livebox.home/mhsLoader-built.js), chercher 38384040373937396665.
 
