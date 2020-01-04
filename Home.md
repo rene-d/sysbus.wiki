@@ -17,6 +17,7 @@ Cette mise à jour rend caduque l'authentification par la requête [http://liveb
 
 le point d'entrée javascript a changé:
 ```bash
+curl -s http://livebox.home/mhsLoader.js | js-beautify
 curl -s http://livebox.home/loader.js | js-beautify
 curl -s http://livebox.home/common/commonLoader.js | js-beautify
 ```
