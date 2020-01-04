@@ -1,12 +1,12 @@
 Welcome to the sysbus wiki!
 
-###Konami Code
+### Konami Code
 
 Il y a une trace du [Konami Code](https://en.wikipedia.org/wiki/Konami_Code) dans la Livebox 4 !
 
 Dans le JavaScript chapeau [http://livebox.home/mhsLoader-built.js](http://livebox.home/mhsLoader-built.js), chercher 38384040373937396665.
 
-###Mise à jour firmware SG40_sip-fr-2.19.2.1_7.21.3.1
+### Mise à jour firmware SG40_sip-fr-2.19.2.1_7.21.3.1
 
 En janvier 2017 Orange a déployé une mise à jour du firmware pour les Livebox 4.
 
