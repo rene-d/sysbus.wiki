@@ -1,4 +1,4 @@
-
+```
 sysbys Scheduler:getCompleteSchedules type=ToD
 
 
@@ -12,3 +12,4 @@ sysbus Devices.Device.<MAC>:setName name="nom-equipement"
 
 type=ToD|WLAN|RUE
 
+```
